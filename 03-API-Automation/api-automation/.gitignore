@@ -1,0 +1,18 @@
+# Build output
+target/
+
+# Generated reports (the Excel documents live in docs/)
+reports/ExtentReport.html
+allure-results/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
